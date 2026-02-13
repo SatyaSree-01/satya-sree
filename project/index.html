@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Curriculum Designer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generative AI Curriculum Designer</h1>
+        <p>Generate structured courses and learning outcomes based on educational requirements.</p>
+
+        <div class="form-section">
+            <label>Program Name</label>
+            <input type="text" id="programName" placeholder="e.g., B.Tech Computer Science">
+
+            <label>Level</label>
+            <select id="level">
+                <option>Undergraduate</option>
+                <option>Postgraduate</option>
+                <option>Diploma</option>
+            </select>
+
+            <label>Industry Focus</label>
+            <input type="text" id="industry" placeholder="e.g., Artificial Intelligence">
+
+            <button onclick="generateCurriculum()">Generate Curriculum</button>
+        </div>
+
+        <div id="output" class="output-section"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
